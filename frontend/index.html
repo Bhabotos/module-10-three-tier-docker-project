@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Three-Tier Task Manager</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f4f6;
+            padding: 40px;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        input, button {
+            padding: 12px;
+            margin: 5px 0;
+        }
+
+        input {
+            width: 65%;
+        }
+
+        li {
+            padding: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Three-Tier Task Manager</h1>
+
+        <input id="taskInput" placeholder="Enter a new task">
+
+        <button onclick="addTask()">Add Task</button>
+
+        <h3>Task List</h3>
+
+        <ul id="taskList"></ul>
+
+        <p id="status">Checking application...</p>
+
+    </div>
+
+    <script src="/app.js"></script>
+
+</body>
+</html>
