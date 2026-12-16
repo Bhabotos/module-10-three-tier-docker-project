@@ -337,15 +337,56 @@ If I had one more week, I would implement automated MySQL backups and test the r
 
 A production deployment should also use regularly rotated credentials, least-privilege deployment access, tested database backups and monitoring.
 
-## Evidence
+## Evidence Gallery
 
-Screenshots are organized in the `evidence/` directory.
+All implementation screenshots are available in the repository.
 
-| Folder | Evidence |
-|---|---|
-| `evidence/task-2/` | Compose configuration, deployment, container health and database persistence |
-| `evidence/task-3/` | GitHub Actions workflow and Docker Hub image tags |
-| `evidence/task-4/` | EC2 application, containers, API health, database records, successful CI/CD and rollback |
+### Task 1: Docker Image Optimization
+
+1. [Backend Optimized Dockerfile](evidence/task-1/01-backend-optimized-dockerfile.png)
+2. [Frontend Optimized Dockerfile](evidence/task-1/02-frontend-optimized-dockerfile.png)
+3. [Image Size Comparison](evidence/task-1/03-image-size-before-after.png)
+4. [Backend Non-root Verification](evidence/task-1/04-backend-non-root-verification.png)
+5. [Frontend Non-root Verification](evidence/task-1/05-frontend-non-root-verification.png)
+6. [Backend Health Check](evidence/task-1/06-backend-health-check.png)
+7. [Frontend HTTP 200](evidence/task-1/07-frontend-http-200.png)
+8. [Frontend Backend API Integration](evidence/task-1/08-frontend-backend-api-integration.png)
+
+### Task 2: Docker Compose
+
+1. [Compose Configuration](evidence/task-2/01-compose-configuration.png)
+2. [Compose Deployment](evidence/task-2/02-compose-deployment.png)
+3. [All Containers Healthy](evidence/task-2/03-all-containers-healthy.png)
+4. [Frontend HTTP 200](evidence/task-2/04-frontend-http-200.png)
+5. [Backend API Health](evidence/task-2/05-backend-api-health.png)
+6. [MySQL Volume Persistence](evidence/task-2/06-mysql-volume-persistence.png)
+7. [Additional Container Health](evidence/task-2/07-all-containers-healthy.png)
+
+### Task 3: GitHub Actions CI Pipeline
+
+1. [GitHub Actions Workflow Success](evidence/task-3/01-github-actions-workflow-success.png)
+2. [Backend Docker Hub Tags](evidence/task-3/02-backend-docker-hub-tags.png)
+3. [Frontend Docker Hub Tags](evidence/task-3/03-frontend-docker-hub-tags.png)
+
+### Task 4: AWS EC2 Deployment and Rollback
+
+1. [EC2 Public IP Application](evidence/task-4/04-ec2-public-ip-application.png)
+2. [EC2 Docker Containers](evidence/task-4/05-ec2-docker-ps.png)
+3. [EC2 API Health](evidence/task-4/06-ec2-api-health.png)
+4. [EC2 Task API](evidence/task-4/07-ec2-task-api.png)
+5. [EC2 Database Records](evidence/task-4/08-ec2-database-records.png)
+6. [GitHub Actions CI/CD Success](evidence/task-4/09-github-actions-cicd-success.png)
+7. [EC2 Deployed Commit SHA](evidence/task-4/10-ec2-deployed-commit-sha.png)
+8. [EC2 Containers Healthy](evidence/task-4/11-ec2-all-containers-healthy.png)
+9. [Production Task API](evidence/task-4/12-ec2-task-api-production.png)
+10. [Automatic Rollback Success](evidence/task-4/13-automatic-rollback-success.png)
+
+### Live Deployment and Repositories
+
+- [Production Application](http://15.206.89.202)
+- [GitHub Actions](https://github.com/Bhabotos/module-10-three-tier-docker-project/actions)
+- [Backend Docker Hub](https://hub.docker.com/r/bhabotosdev/three-tier-backend)
+- [Frontend Docker Hub](https://hub.docker.com/r/bhabotosdev/three-tier-frontend)
 
 ## Conclusion
 
